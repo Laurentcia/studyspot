@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "nama_tempat": "Treetales Coffee & Eatery by Taman Teduh",
+        "rating": 4.9,
+        "alamat": "Jl. Tirto Usodo Tim. No.29",
+        "deskripsi": "Tempatnya nyaman untuk tugas, wifi nya kenceng, coffe nya juga enak.",
+        "fasilitas": ["Wi-Fi", "Stop Kontak", "Parkir Luas", "Outdoor Area"],
+        "jam_buka": "08.00 - 22.00 WIB",
+        "kategori": "Kafe",
+        "gambar_url": "/api/images/treetales.jpg" 
+    },
+    {
+        "id": 2,
+        "nama_tempat": "Pixel Coffeeshop",
+        "rating": 4.7,
+        "alamat": "Jl. Tembalang Baru IV No.35",
+        "deskripsi": "Worth the price (18k up), tempatnya nyaman, pelayanannya oke & ramah.",
+        "fasilitas": ["Wi-Fi", "AC", "Outdoor Area", "Ruang Non-Smoking"],
+        "jam_buka": "09.00 - 23.00 WIB",
+        "kategori": "Kedai Kopi",
+        "gambar_url": "/api/images/pixel.jpg"
+    },
+    {
+        "id": 3,
+        "nama_tempat": "Antarakata Coffee & Space",
+        "rating": 4.5,
+        "alamat": "Jl. Durian Raya No.65 - 67",
+        "deskripsi": "Tempatnya nyaman cocok kalau mau ngopi sambil buka laptop.",
+        "fasilitas": ["Wi-Fi Cepat", "AC", "Ruang Non-Smoking", "Stop Kontak"],
+        "jam_buka": "10.00 - 24.00 WIB",
+        "kategori": "Kafe",
+        "gambar_url": "/api/images/antarakata.jpg"
+    },
+    {
+        "id": 4,
+        "nama_tempat": "The Ambaru Coffee And Eatery",
+        "rating": 4.6,
+        "alamat": "Jl. Mangunharjo",
+        "deskripsi": "Ambiencenya enak, pelayanan bagus, cocok buat tugas.",
+        "fasilitas": ["Wi-Fi", "AC", "Parkir Luas", "Toilet"],
+        "jam_buka": "09.30 - 22.00 WIB",
+        "kategori": "Kafe",
+        "gambar_url": "/api/images/ambaru.jpg"
+    },
+    {
+        "id": 5,
+        "nama_tempat": "Semasa Kopi Tembalang",
+        "rating": 4.5,
+        "alamat": "Jl. Mulawarman Raya No.4",
+        "deskripsi": "Tempat populer di Tembalang, sering ramai tapi nyaman untuk kerja.",
+        "fasilitas": ["Wi-Fi", "Outdoor Seating", "Stop Kontak"],
+        "jam_buka": "07.00 - 21.00 WIB",
+        "kategori": "Kedai Kopi",
+        "gambar_url": "/api/images/semasa.jpg"
+    }
+]
